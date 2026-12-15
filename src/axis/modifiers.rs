@@ -1,5 +1,5 @@
 use crate::{AxisBinding, inputs::Inputs};
-use bevy::math::Curve;
+use bevy::curve::Curve;
 use std::fmt::Debug;
 
 /// A modifier that applies a curve to the axis value. This is useful for creating non-linear input responses.

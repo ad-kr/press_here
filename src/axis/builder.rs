@@ -6,7 +6,7 @@ use crate::{
         modifiers::{Multiply, Transformation, WithCurve},
     },
 };
-use bevy::math::Curve;
+use bevy::curve::Curve;
 
 pub trait AxisBindingBuilder: AxisBinding + Sized {
     /// Returns a new axis binding that is only active when the given trigger binding is active.
